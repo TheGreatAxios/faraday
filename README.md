@@ -49,7 +49,7 @@ Click **Load demo CT/MR** (bundled UPENN-GBM T1-Gd, CC BY 4.0) or open your own 
 - ChatGPT desktop in-app browser (WebMCP on by default), or
 - Chrome 149+ with `chrome://flags/#enable-webmcp-testing` enabled
 
-Vendored copies of `@thegreataxios/webmcp-core` and `@thegreataxios/webmcp-react` live under `vendor/` so this repo builds without private `file:` links or an npm publish.
+Faraday installs `@thegreataxios/webmcp-core` and `@thegreataxios/webmcp-react` directly from npm (W3C WebMCP Nov 2026 spec).
 
 ## Sample data
 

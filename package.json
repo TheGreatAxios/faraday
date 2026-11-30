@@ -16,8 +16,8 @@
   },
   "dependencies": {
     "@niivue/niivue": "next",
-    "@thegreataxios/webmcp-core": "file:./vendor/webmcp-core",
-    "@thegreataxios/webmcp-react": "file:./vendor/webmcp-react",
+    "@thegreataxios/webmcp-core": "^0.2.1",
+    "@thegreataxios/webmcp-react": "^0.2.1",
     "react": "^19.2.0",
     "react-dom": "^19.2.0"
   },

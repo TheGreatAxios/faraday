@@ -1,12 +1,12 @@
 # WebMCP on Faraday
 
-Devpost asks for repos that call `document.modelContext.registerTool`. Faraday does that through `@thegreataxios/webmcp-react`; the call site in the vendored runtime is:
+Devpost asks for repos that call `document.modelContext.registerTool`. Faraday does that through `@thegreataxios/webmcp-react` (installed from npm); the call site in the runtime is:
 
 ```js
 document.modelContext.registerTool(descriptor, { signal, exposedTo })
 ```
 
-(`vendor/webmcp-react/dist/index.js`)
+(`@thegreataxios/webmcp-react` → `packages/react/src/provider.tsx`)
 
 ## Tools registered on the page
 
