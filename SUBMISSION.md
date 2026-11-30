@@ -27,7 +27,7 @@ Hospitals cannot upload sensitive CT and MRI scans to cloud AI without violating
 
 ## How we implemented WebMCP
 
-`document.modelContext.registerTool` via vendored `@thegreataxios/webmcp-react` (`WebMCPTool`, `ExperimentalWebMCPJourney`, `ExperimentalWebMCPGuardedTool`). Polyfill installs when native WebMCP is absent. Intensity histogram uses WebGPU compute with a timed CPU fallback. Region labels paint into NiiVue’s drawing overlay. Study switches bump a load epoch so in-flight agent work cannot paint the wrong volume.
+`document.modelContext.registerTool` via `@thegreataxios/webmcp-react` (`WebMCPTool`, `ExperimentalWebMCPJourney`, `ExperimentalWebMCPGuardedTool`). Polyfill installs when native WebMCP is absent. Intensity histogram uses WebGPU compute with a timed CPU fallback. Region labels paint into NiiVue’s drawing overlay. Study switches bump a load epoch so in-flight agent work cannot paint the wrong volume.
 
 ## Submission links
 

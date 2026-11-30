@@ -10,7 +10,7 @@ Use the Devpost Hackathons plugin in Codex for register/submit. Paste pack is `S
 |------|----------|
 | Live app | https://thegreataxios.github.io/faraday/ |
 | Repo (MIT, public) | https://github.com/TheGreatAxios/faraday |
-| Vendored deps (no private `file:../`) | `vendor/webmcp-*` |
+| Published npm deps (no private `file:../`) | `@thegreataxios/webmcp-{core,react}@^0.2.1` |
 | Tools | `describe_study`, `find_regions`, `focus_region`, `set_view`, `export_findings` (HITL) |
 | Multi-file / agents | Load epoch + exclusive tool queue; live `e2e-multifile` on Pages |
 | Journeys | `review`, `report` |
